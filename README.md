@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://i.ibb.co.com/HT7zW3j8/1773659999397.jpg" alt="Banner" width="100%" />
+  <img src="https://i.ibb.co.com/PGdKqfNF/Gemini-Generated-Image-4aec8047bb023e73-2.jpg" alt="Banner" width="100%" />
 </p>
 
 <h1 align="center">Hi, I'm Tarif Hasan Samin 👋</h1>
